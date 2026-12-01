@@ -111,7 +111,7 @@ Outside work, I do landscape photography, play trombone in the MIT Concert Band,
 <tr><td>Largest model trained</td><td>&gt; 30M parameters</td></tr>
 <tr><td>Most GPUs at once</td><td>Four H100s for a week, multi-node</td></tr>
 <tr><td>Largest tabular training run</td><td>56M rows across four A100s. XGBoost, of course</td></tr>
-<tr><td>Deadlift</td><td>365 lb &times; 5</td></tr>
+<tr><td>Deadlift</td><td>405 lb &times; 1</td></tr>
 <tr><td>Squat</td><td>315 lb &times; 5</td></tr>
 <tr><td>Bench press</td><td>195 lb &times; 4</td></tr>
 <tr><td>Hot dogs consumed at a sporting event</td><td>6</td></tr>
