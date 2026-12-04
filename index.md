@@ -7,14 +7,14 @@ layout: page
 
 
 # Ryley McConkey
-PhD, P.Eng.
+PhD
 
 [Email](mailto:rmcconke@mit.edu) / [Github](https://github.com/rmcconke) / [Google Scholar](https://scholar.google.com/citations?user=GcAsX_EAAAAJ&hl=en) / [LinkedIn](https://www.linkedin.com/in/ryley-mcconkey/) / [ORCID](https://orcid.org/0000-0003-0674-1849)
 
 
 I'm a postdoc working with the [Atomic Architects](https://atomicarchitects.com/) and [Multiscale Mariners](https://multiscalemariners.com/) research groups at MIT. I build machine learning methods for fluid mechanics and turbulence, and I work on applying them to practical problems in engineering. My current work includes subgrid-scale modelling for LES, closure modelling and benchmarking for RANS, equivariant network architectures, and applications in ocean modelling and atmospheric re-entry. I love fluid mechanics, and computational fluid dynamics (CFD)! Check out my [YouTube playlist](https://youtube.com/playlist?list=PLuV-XJJZrRRdv2KTVYH8mer53Q9pl31mK&si=dF3x-q-c1wbmNGwZ), [lectures](https://youtube.com/playlist?list=PLuV-XJJZrRRdR_fZkK2JFPJcnh6oagg20&si=8jwyXrmZDP60qn3p), and [blog posts](/writing/).
 
-Alongside my PhD, I spent five years doing engineering design, simulation, and research in industry. I designed medical devices like autoinjectors and aerosol containment devices at [MACH32](https://www.mach32.net/), automated CFD workflows at [Orbital Stack](https://orbitalstack.com/), and developed machine learning models for wind engineering at [RWDI](https://rwdi.com/en_ca/). I've been a licensed Professional Engineer in Ontario since 2024.
+Alongside my PhD, I spent five years doing engineering design, simulation, and research in industry. I designed medical devices like autoinjectors and aerosol containment devices at [MACH32](https://www.mach32.net/), automated CFD workflows at [Orbital Stack](https://orbitalstack.com/), and developed machine learning models for wind engineering at [RWDI](https://rwdi.com/en_ca/).
 
 <img src="/images/ezgif.com-gif-maker_best_0.gif" alt="vortex shedding from a cube" style="width: 500px; height: auto;">
 
