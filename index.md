@@ -29,6 +29,14 @@ Alongside my PhD, I spent five years doing engineering design, simulation, and r
 - **Machine learning for constitutive modelling in CHEFSI**, a DOE/NNSA PSAAP-IV Predictive Simulation Center at MIT. I lead the machine learning team (4-5 graduate students) on learning material response for thermal protection systems under atmospheric re-entry conditions. [CHEFSI website](https://chefsi.mit.edu/)
 
 ## News
+- **December 2026**: Our paper, "Rotational equivariance and locality in data-driven subgrid-scale closures", has been published in [Computer Methods in Applied Mechanics and Engineering](https://doi.org/10.1016/j.cma.2026.119690).
+
+- **December 2026**: Abigail Bodner presented our poster on learning nested latent representations to recover fine-scale ocean dynamics at the AGU Fall Meeting in San Francisco ([poster](/docs/2026.12_AGU_Poster.pdf)).
+
+  <img src="/images/2026_agu_poster.png" alt="Learning nested latent representations to recover fine-scale ocean dynamics" style="width: 100%; max-width: 560px; height: auto;">
+
+- **November 2026**: I presented something we're cooking up to correct hydrostatic models of ocean turbulence at an Interact session at the APS DFD 2026 meeting ([abstract](https://dfd-meeting.aps.org/dfd/2026/events/B05), [slide](/docs/2026.11.22_McConkey_Ryley_APS_DFD_Interact.pdf)).
+
 - **July 2026**: We have a new preprint out on rotational equivariance and locality in data-driven subgrid-scale closures for LES. Check it out on [arXiv](https://arxiv.org/abs/2607.26850).
 
 - **April 2026**: The Closure Challenge benchmark is fully live on [github](https://github.com/rmcconke/closure-challenge-benchmark). We also put a [preprint on arXiv](https://arxiv.org/abs/2603.28884) discussing this challenge, but the github page is the main source of up-to-date information for the benchmark. Ongoing submissions are encouraged!

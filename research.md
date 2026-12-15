@@ -55,7 +55,7 @@ LES resolves the large scales and models the small ones, which makes the subgrid
 
 How much spatial context does a subgrid scale model need? A classical SGS model is purely local (AKA pointwise). A convolutional network is not: it has a kernel which passes over nearby points. Locality is cheaper, easier to parallelize, and easier to reason about, but it is not obvious how much accuracy it costs in the context of SGS modelling.
 
-Also, is rotational equivariance worth its computational cost in this setting? While it is a symmetry of the physics, it is an expensive and often unwieldy architectural constraint. In our [preprint](https://arxiv.org/abs/2607.26850), we study the data efficiency and generalization of equivariant and non-equivariant SGS models.
+Also, is rotational equivariance worth its computational cost in this setting? While it is a symmetry of the physics, it is an expensive and often unwieldy architectural constraint. In our [paper](https://doi.org/10.1016/j.cma.2026.119690), we study the data efficiency and generalization of equivariant and non-equivariant SGS models.
 
 ## Equivariance and symmetry
 
@@ -89,33 +89,33 @@ See also [Google Scholar](https://scholar.google.com/citations?user=GcAsX_EAAAAJ
 
 ## Preprints and manuscripts under review
 
-1. **R. McConkey**, J. Balla, E. Hofgard, T. Smidt, A. Bodner, "Rotational equivariance and locality in data-driven subgrid-scale closures," *arXiv*:2607.26850 (2026). Under review, *Computer Methods in Applied Mechanics and Engineering*. [arXiv](https://arxiv.org/abs/2607.26850)
+1. **R. McConkey**, T. Buchanan, T. Smidt, A. Bodner, R. Dwight, P. Cinnella, "The Closure Challenge: a benchmark task for machine learning in turbulence modelling," *arXiv*:2603.28884 (2026). [arXiv](https://arxiv.org/abs/2603.28884)
 
-2. **R. McConkey**, T. Buchanan, T. Smidt, A. Bodner, R. Dwight, P. Cinnella, "The Closure Challenge: a benchmark task for machine learning in turbulence modelling," *arXiv*:2603.28884 (2026). Under review, NeurIPS. [arXiv](https://arxiv.org/abs/2603.28884)
+2. **R. McConkey**, J. Balla, J. Bailey, A. Backour, E. Hofgard, T. Jaakkola, A. Bodner, T. Smidt, "Turbulence teaches equivariance to neural networks," *arXiv*:2602.04695 (2026). [arXiv](https://arxiv.org/abs/2602.04695)
 
-3. **R. McConkey**, J. Balla, J. Bailey, A. Backour, E. Hofgard, T. Jaakkola, A. Bodner, T. Smidt, "Turbulence teaches equivariance to neural networks," *arXiv*:2602.04695 (2026). Under review, *Physical Review Fluids*. [arXiv](https://arxiv.org/abs/2602.04695)
-
-4. N. Kalia, **R. McConkey**, E. Yee, F. S. Lien, "Bayesian optimization of the GEKO turbulence model for predicting flow separation over a smooth surface," *arXiv*:2502.11218 (2025). [arXiv](https://arxiv.org/abs/2502.11218)
+3. N. Kalia, **R. McConkey**, E. Yee, F. S. Lien, "Bayesian optimization of the GEKO turbulence model for predicting flow separation over a smooth surface," *arXiv*:2502.11218 (2025). [arXiv](https://arxiv.org/abs/2502.11218)
 
 ## Peer-reviewed journal articles
 
-1. **R. McConkey**, N. Kalia, E. Yee, F. S. Lien, "Realisability-informed machine learning for turbulence anisotropy mappings," *Journal of Fluid Mechanics* **1019**, A49 (2025). [Journal](https://www.cambridge.org/core/journals/journal-of-fluid-mechanics/article/realisabilityinformed-machine-learning-for-turbulence-anisotropy-mappings/0FADE317B80F7962EA990D1D9EA3C24A) · [arXiv](https://arxiv.org/abs/2406.11603)
+1. **R. McConkey**, J. Balla, E. Hofgard, T. Smidt, A. Bodner, "Rotational equivariance and locality in data-driven subgrid-scale closures," *Computer Methods in Applied Mechanics and Engineering* **465**, 119690 (2027). [Journal](https://doi.org/10.1016/j.cma.2026.119690) · [arXiv](https://arxiv.org/abs/2607.26850)
 
-2. N. Kalia, **R. McConkey**, E. Yee, F. S. Lien, "Kolmogorov-Arnold networks for turbulence anisotropy mapping," *Physics of Fluids* **37**, 085140 (2025). [arXiv](https://arxiv.org/abs/2505.19366)
+2. **R. McConkey**, N. Kalia, E. Yee, F. S. Lien, "Realisability-informed machine learning for turbulence anisotropy mappings," *Journal of Fluid Mechanics* **1019**, A49 (2025). [Journal](https://www.cambridge.org/core/journals/journal-of-fluid-mechanics/article/realisabilityinformed-machine-learning-for-turbulence-anisotropy-mappings/0FADE317B80F7962EA990D1D9EA3C24A) · [arXiv](https://arxiv.org/abs/2406.11603)
 
-3. **R. McConkey**, N. Kalia, E. Yee, F. S. Lien, "Turbo-RANS: straightforward and efficient Bayesian optimization of turbulence model coefficients," *International Journal of Numerical Methods for Heat and Fluid Flow* **34**(8), 2986-3016 (2024). [Journal](https://www.emerald.com/hff/article-abstract/34/8/2986/1234503/Turbo-RANS-straightforward-and-efficient-Bayesian?redirectedFrom=fulltext)
+3. N. Kalia, **R. McConkey**, E. Yee, F. S. Lien, "Kolmogorov-Arnold networks for turbulence anisotropy mapping," *Physics of Fluids* **37**, 085140 (2025). [arXiv](https://arxiv.org/abs/2505.19366)
 
-4. **R. McConkey**, E. Yee, F. S. Lien, "On the generalizability of machine-learning-assisted anisotropy mappings for predictive turbulence modelling," *International Journal of Computational Fluid Dynamics* **36**(7), 555-577 (2022). [arXiv](https://arxiv.org/abs/2206.05226)
+4. **R. McConkey**, N. Kalia, E. Yee, F. S. Lien, "Turbo-RANS: straightforward and efficient Bayesian optimization of turbulence model coefficients," *International Journal of Numerical Methods for Heat and Fluid Flow* **34**(8), 2986-3016 (2024). [Journal](https://www.emerald.com/hff/article-abstract/34/8/2986/1234503/Turbo-RANS-straightforward-and-efficient-Bayesian?redirectedFrom=fulltext)
 
-5. Z. Cheng, **R. McConkey**, E. Yee, F. S. Lien, "Numerical investigation of noise suppression and amplification in forced oscillations of single and tandem cylinders in high Reynolds number turbulent flows," *Applied Mathematical Modelling* **117**, 652-686 (2023).
+5. **R. McConkey**, E. Yee, F. S. Lien, "On the generalizability of machine-learning-assisted anisotropy mappings for predictive turbulence modelling," *International Journal of Computational Fluid Dynamics* **36**(7), 555-577 (2022). [arXiv](https://arxiv.org/abs/2206.05226)
 
-6. M. Cann, **R. McConkey**, F. S. Lien, W. Melek, E. Yee, "A data-driven approach for generating vortex-shedding regime maps for an oscillating cylinder," *Energies* **16**(11), 4440 (2023).
+6. Z. Cheng, **R. McConkey**, E. Yee, F. S. Lien, "Numerical investigation of noise suppression and amplification in forced oscillations of single and tandem cylinders in high Reynolds number turbulent flows," *Applied Mathematical Modelling* **117**, 652-686 (2023).
 
-7. **R. McConkey**, E. Yee, F. S. Lien, "Deep structured neural networks for turbulence closure modelling," *Physics of Fluids* **34**, 035110 (2022). [Journal](https://doi.org/10.1063/5.0083074) · [arXiv](https://arxiv.org/abs/2201.01710)
+7. M. Cann, **R. McConkey**, F. S. Lien, W. Melek, E. Yee, "A data-driven approach for generating vortex-shedding regime maps for an oscillating cylinder," *Energies* **16**(11), 4440 (2023).
 
-8. Y. Wu, Z. Cheng, **R. McConkey**, F. S. Lien, E. Yee, "Modelling of flow-induced vibration of bluff bodies: a comprehensive survey and future prospects," *Energies* **15**(22), 8719 (2022).
+8. **R. McConkey**, E. Yee, F. S. Lien, "Deep structured neural networks for turbulence closure modelling," *Physics of Fluids* **34**, 035110 (2022). [Journal](https://doi.org/10.1063/5.0083074) · [arXiv](https://arxiv.org/abs/2201.01710)
 
-9. **R. McConkey**, E. Yee, F. S. Lien, "A curated dataset for data-driven turbulence modelling," *Nature Scientific Data* **8**, 255 (2021). [Journal](https://doi.org/10.1038/s41597-021-01034-2) · [arXiv](https://arxiv.org/abs/2103.11515) · [Dataset](https://doi.org/10.34740/kaggle/dsv/2637500)
+9. Y. Wu, Z. Cheng, **R. McConkey**, F. S. Lien, E. Yee, "Modelling of flow-induced vibration of bluff bodies: a comprehensive survey and future prospects," *Energies* **15**(22), 8719 (2022).
+
+10. **R. McConkey**, E. Yee, F. S. Lien, "A curated dataset for data-driven turbulence modelling," *Nature Scientific Data* **8**, 255 (2021). [Journal](https://doi.org/10.1038/s41597-021-01034-2) · [arXiv](https://arxiv.org/abs/2103.11515) · [Dataset](https://doi.org/10.34740/kaggle/dsv/2637500)
 
 ## Invited talks
 
@@ -131,31 +131,35 @@ See also [Google Scholar](https://scholar.google.com/citations?user=GcAsX_EAAAAJ
 
 ## Conference papers, posters, and presentations
 
-1. J. Balla, J. Bailey, A. Backour, E. Hofgard, T. Jaakkola, T. Smidt, **R. McConkey** (presenter), "Implicit augmentation from distributional symmetry in turbulence super-resolution," Machine Learning and the Physical Sciences, NeurIPS, San Diego, USA (2025). [Paper](https://arxiv.org/abs/2509.20683)
+1. **R. McConkey**, I. Subramanian, A. Bodner (presenter), "Learning nested latent representations to recover fine-scale ocean dynamics," AGU Fall Meeting, San Francisco, USA (2026). [Poster](/docs/2026.12_AGU_Poster.pdf)
 
-2. **R. McConkey** (presenter), J. Balla, E. Hofgard, T. Smidt, "Equivariant machine learning of sub-grid scale closure models for large eddy simulation," APS Division of Fluid Dynamics Annual Meeting, Houston, USA (2025). [Poster](/docs/2025.11.23_McConkey_Ryley_APS_DFD_Interact.pdf)
+2. **R. McConkey** (presenter), I. Subramanian, A. Bodner, "Nested latent representations of turbulent flows for inverting coarse-grained physics," APS Division of Fluid Dynamics Annual Meeting, Orlando, USA (2026). [Abstract](https://dfd-meeting.aps.org/dfd/2026/events/B05) · [Slide](/docs/2026.11.22_McConkey_Ryley_APS_DFD_Interact.pdf)
 
-3. **R. McConkey** (presenter), S. Peng, S. Snider, S. Silvestri, T. Smidt, A. Bodner, "Multi-scale ocean turbulence with Euclidean neural networks," Gordon Research Conference: Machine Learning for Actionable Climate Science, Rhode Island, USA (2025).
+3. J. Balla, J. Bailey, A. Backour, E. Hofgard, T. Jaakkola, T. Smidt, **R. McConkey** (presenter), "Implicit augmentation from distributional symmetry in turbulence super-resolution," Machine Learning and the Physical Sciences, NeurIPS, San Diego, USA (2025). [Paper](https://arxiv.org/abs/2509.20683)
 
-4. **R. McConkey** (presenter), A. Backour, J. Balla, E. Hofgard, J. Nigam, T. Smidt, "The role of local rotational symmetries and equivariance in data-driven fluid mechanics," 33rd Annual Conference of the CFD Society of Canada, Montreal, Canada (2025).
+4. **R. McConkey** (presenter), J. Balla, E. Hofgard, T. Smidt, "Equivariant machine learning of sub-grid scale closure models for large eddy simulation," APS Division of Fluid Dynamics Annual Meeting, Houston, USA (2025). [Poster](/docs/2025.11.23_McConkey_Ryley_APS_DFD_Interact.pdf)
 
-5. **R. McConkey** (presenter), A. Backour, J. Balla, E. Hofgard, J. Nigam, T. Smidt, "On rotational equivariance as an inductive bias in machine learning for fluids," ERCOFTAC Workshop on Data-Driven Fluid Mechanics, London, UK (2025). [Slides](/docs/2025.04.02%20ERCOFTAC%20Workshop%20Presentation.pdf)
+5. **R. McConkey** (presenter), S. Peng, S. Snider, S. Silvestri, T. Smidt, A. Bodner, "Multi-scale ocean turbulence with Euclidean neural networks," Gordon Research Conference: Machine Learning for Actionable Climate Science, Rhode Island, USA (2025).
 
-6. F. S. Lien, E. Yee, D. Orchard, C. Li, Z. Cheng, Y. Wu, H. H. Huang, **R. McConkey** (presenter), J. Wang, L. H. Chen, J. Yi, N. Kalia, "Development of a simulation environment for the assessment of urban air mobility vehicles: energy efficiency, noise, and icing," Sustainable Aeronautics Summit, Waterloo Institute for Sustainable Aeronautics, Canada (2023).
+6. **R. McConkey** (presenter), A. Backour, J. Balla, E. Hofgard, J. Nigam, T. Smidt, "The role of local rotational symmetries and equivariance in data-driven fluid mechanics," 33rd Annual Conference of the CFD Society of Canada, Montreal, Canada (2025).
 
-7. **R. McConkey** (presenter), A. Mole, A. Skillen, A. Revell, E. Yee, F. S. Lien, "Machine learning augmented turbulence modelling for massively separated three-dimensional flows," Computational Fluids Conference, Cannes, France (2023).
+7. **R. McConkey** (presenter), A. Backour, J. Balla, E. Hofgard, J. Nigam, T. Smidt, "On rotational equivariance as an inductive bias in machine learning for fluids," ERCOFTAC Workshop on Data-Driven Fluid Mechanics, London, UK (2025). [Slides](/docs/2025.04.02%20ERCOFTAC%20Workshop%20Presentation.pdf)
 
-8. **R. McConkey**, A. Mole (presenter), A. Skillen, A. Revell, E. Yee, F. S. Lien, "XGBoost-augmented RANS closure modelling of complex 3D flows," Workshop on Data-Driven Methods for Fluid Mechanics, Leeds Institute for Fluid Dynamics, Leeds, UK (2023).
+8. F. S. Lien, E. Yee, D. Orchard, C. Li, Z. Cheng, Y. Wu, H. H. Huang, **R. McConkey** (presenter), J. Wang, L. H. Chen, J. Yi, N. Kalia, "Development of a simulation environment for the assessment of urban air mobility vehicles: energy efficiency, noise, and icing," Sustainable Aeronautics Summit, Waterloo Institute for Sustainable Aeronautics, Canada (2023).
 
-9. **R. McConkey**, E. Yee, F. S. Lien, "Deep learning-based turbulence closure with improved optimal eddy viscosity prediction," Proceedings of the 29th Annual Conference of the CFD Society of Canada (2021). **Best Student Paper.**
+9. **R. McConkey** (presenter), A. Mole, A. Skillen, A. Revell, E. Yee, F. S. Lien, "Machine learning augmented turbulence modelling for massively separated three-dimensional flows," Computational Fluids Conference, Cannes, France (2023).
 
-10. M. Cann, **R. McConkey**, F. S. Lien, W. Melek, E. Yee, "Mode classification for vortex shedding from an oscillating wind turbine using machine learning," *Journal of Physics: Conference Series* **2141**(1), 012009 (2021).
+10. **R. McConkey**, A. Mole (presenter), A. Skillen, A. Revell, E. Yee, F. S. Lien, "XGBoost-augmented RANS closure modelling of complex 3D flows," Workshop on Data-Driven Methods for Fluid Mechanics, Leeds Institute for Fluid Dynamics, Leeds, UK (2023).
 
-11. **R. McConkey**, L. Long, A. Komrakova, J. G. Wong, "Evaluation of RANS turbulence models and boundary conditions for CFD simulations of a finite wing in ground effect," Okanagan Fluid Dynamics Meeting, Canmore, Canada (2019).
+11. **R. McConkey**, E. Yee, F. S. Lien, "Deep learning-based turbulence closure with improved optimal eddy viscosity prediction," Proceedings of the 29th Annual Conference of the CFD Society of Canada (2021). **Best Student Paper.**
 
-12. **R. McConkey** (presenter), L. Long, A. Komrakova, J. G. Wong, "3D simulations of a finite wing in ground effect," Undergraduate Research Symposium, University of Alberta (2019).
+12. M. Cann, **R. McConkey**, F. S. Lien, W. Melek, E. Yee, "Mode classification for vortex shedding from an oscillating wind turbine using machine learning," *Journal of Physics: Conference Series* **2141**(1), 012009 (2021).
 
-13. **R. McConkey** (presenter), L. Long, A. Komrakova, J. G. Wong, "Simulations of a 2D NACA 0012 airfoil in ground effect," Undergraduate Research Symposium, University of Alberta (2018).
+13. **R. McConkey**, L. Long, A. Komrakova, J. G. Wong, "Evaluation of RANS turbulence models and boundary conditions for CFD simulations of a finite wing in ground effect," Okanagan Fluid Dynamics Meeting, Canmore, Canada (2019).
+
+14. **R. McConkey** (presenter), L. Long, A. Komrakova, J. G. Wong, "3D simulations of a finite wing in ground effect," Undergraduate Research Symposium, University of Alberta (2019).
+
+15. **R. McConkey** (presenter), L. Long, A. Komrakova, J. G. Wong, "Simulations of a 2D NACA 0012 airfoil in ground effect," Undergraduate Research Symposium, University of Alberta (2018).
 
 ## Patent applications
 
