@@ -97,7 +97,7 @@ See also [Google Scholar](https://scholar.google.com/citations?user=GcAsX_EAAAAJ
 
 ## Peer-reviewed journal articles
 
-1. **R. McConkey**, J. Balla, E. Hofgard, T. Smidt, A. Bodner, "Rotational equivariance and locality in data-driven subgrid-scale closures," *Computer Methods in Applied Mechanics and Engineering* **465**, 119690 (2027). [Journal](https://doi.org/10.1016/j.cma.2026.119690) · [arXiv](https://arxiv.org/abs/2607.26850)
+1. **R. McConkey**, J. Balla, E. Hofgard, T. Smidt, A. Bodner, "Rotational equivariance and locality in data-driven subgrid-scale closures," *Computer Methods in Applied Mechanics and Engineering* **465**, 119690 (2026). [Journal](https://doi.org/10.1016/j.cma.2026.119690) · [arXiv](https://arxiv.org/abs/2607.26850)
 
 2. **R. McConkey**, N. Kalia, E. Yee, F. S. Lien, "Realisability-informed machine learning for turbulence anisotropy mappings," *Journal of Fluid Mechanics* **1019**, A49 (2025). [Journal](https://www.cambridge.org/core/journals/journal-of-fluid-mechanics/article/realisabilityinformed-machine-learning-for-turbulence-anisotropy-mappings/0FADE317B80F7962EA990D1D9EA3C24A) · [arXiv](https://arxiv.org/abs/2406.11603)
 
