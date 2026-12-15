@@ -33,8 +33,6 @@ Alongside my PhD, I spent five years doing engineering design, simulation, and r
 
 - **December 2026**: Abigail Bodner presented our poster on learning nested latent representations to recover fine-scale ocean dynamics at the AGU Fall Meeting in San Francisco ([poster](/docs/2026.12_AGU_Poster.pdf)).
 
-  <img src="/images/2026_agu_poster.png" alt="Learning nested latent representations to recover fine-scale ocean dynamics" style="width: 100%; max-width: 560px; height: auto;">
-
 - **November 2026**: I presented something we're cooking up to correct hydrostatic models of ocean turbulence at an Interact session at the APS DFD 2026 meeting ([abstract](https://dfd-meeting.aps.org/dfd/2026/events/B05), [slide](/docs/2026.11.22_McConkey_Ryley_APS_DFD_Interact.pdf)).
 
 - **July 2026**: We have a new preprint out on rotational equivariance and locality in data-driven subgrid-scale closures for LES. Check it out on [arXiv](https://arxiv.org/abs/2607.26850).

@@ -7,5 +7,10 @@
     {%- include nav.html -%}
     {{ content }}
 </div>
+<script>
+  document.querySelectorAll('a[href^="http"]').forEach(function (a) {
+    if (a.hostname !== location.hostname) a.target = '_blank';
+  });
+</script>
 </body>
 </html>
