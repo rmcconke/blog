@@ -29,7 +29,7 @@ Alongside my PhD, I spent five years doing engineering design, simulation, and r
 - **Machine learning for constitutive modelling in CHEFSI**, a DOE/NNSA PSAAP-IV Predictive Simulation Center at MIT. I lead the machine learning team (4-5 graduate students) on learning material response for thermal protection systems under atmospheric re-entry conditions. [CHEFSI website](https://chefsi.mit.edu/)
 
 ## News
-- **December 2026**: Our paper, "Rotational equivariance and locality in data-driven subgrid-scale closures", has been published in [Computer Methods in Applied Mechanics and Engineering](https://doi.org/10.1016/j.cma.2026.119690).
+- **December 2026**: Our paper, "Rotational equivariance and locality in data-driven subgrid-scale closures", has been published in [Computer Methods in Applied Mechanics and Engineering](https://doi.org/10.1016/j.cma.2026.119690). Happy large-eddy simulating!
 
 - **December 2026**: Julian Schmid posted a preprint of our work on accelerated thermomechanics of polycrystals with symmetry-aware machine learning. This work is part of our machine learning for constitutive modelling efforts in the [Center for the Exascale Simulation of Coupled High-Enthalpy Fluid-Solid Interactions (CHEFSI)](https://chefsi.mit.edu/). Check it out on [arXiv](https://arxiv.org/abs/2612.23354).
 
