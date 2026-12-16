@@ -46,3 +46,6 @@ highlighter: rouge
 
 # for brave verification
 include: [".well-known"]
+
+# local editor (./edit.sh), never part of the site
+exclude: [EDITING.md, edit.sh, README.md]

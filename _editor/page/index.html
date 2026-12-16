@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Site editor (local)</title>
+<style>
+  html, body { margin: 0; height: 100%; font-family: system-ui, sans-serif; }
+  body { display: flex; flex-direction: column; }
+  header { display: flex; gap: .6em; align-items: center; padding: .4em .6em; border-bottom: 1px solid #ccc; background: #f6f6f6; }
+  #status { color: #555; font-size: .9em; }
+  main { flex: 1; display: flex; min-height: 0; }
+  textarea { width: 45%; border: 0; border-right: 1px solid #ccc; padding: .8em; resize: none; outline: none;
+             font: 14px/1.45 ui-monospace, monospace; tab-size: 4; }
+  iframe { flex: 1; border: 0; }
+</style>
+</head>
+<body>
+<header>
+  <select id="file"></select>
+  <button id="save">Save</button>
+  <button id="reload">Reload file</button>
+  <span id="status"></span>
+</header>
+<main>
+  <textarea id="text" spellcheck="true"></textarea>
+  <iframe id="preview"></iframe>
+</main>
+<script>
+const $ = id => document.getElementById(id);
+const api = '/__edit/api/';
+let saved = '';           // file content as last loaded/saved
+let state = null;
+
+const dirty = () => $('text').value !== saved;
+const status = msg => { $('status').textContent = msg; };
+
+async function getState() {
+  state = await (await fetch(api + 'state', { cache: 'no-store' })).json();
+  return state;
+}
+
+async function open(path) {
+  const res = await fetch(api + 'file?path=' + encodeURIComponent(path), { cache: 'no-store' });
+  if (!res.ok) { status('Could not open ' + path); return; }
+  saved = await res.text();
+  $('text').value = saved;
+  $('preview').src = state.urls[path] || '/';
+  localStorage.setItem('editor-file', path);
+  status('');
+}
+
+// Reload the preview once the site has rebuilt past `build`, keeping the scroll position.
+async function refreshAfter(build) {
+  let built = false;
+  for (let i = 0; i < 120 && !built; i++) {
+    await new Promise(r => setTimeout(r, 250));
+    built = (await getState()).build > build;
+  }
+  if (!built) { status('Saved, but the site did not rebuild (build error?): see the terminal'); return; }
+  const frame = $('preview');
+  let y = 0;
+  try { y = frame.contentWindow.scrollY; } catch (e) {}
+  frame.addEventListener('load', () => { try { frame.contentWindow.scrollTo(0, y); } catch (e) {} }, { once: true });
+  frame.contentWindow.location.reload();
+  status('Saved and rebuilt');
+}
+
+async function save() {
+  const path = $('file').value, content = $('text').value;
+  status('Saving...');
+  const res = await fetch(api + 'file', {
+    method: 'POST', headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({ path, content, base: saved })
+  });
+  const out = await res.json();
+  if (!res.ok) { status('Save failed: ' + out.error); return; }
+  saved = content;
+  if (!out.saved) { status('No changes'); return; }
+  status('Saved, rebuilding...');
+  refreshAfter(out.build);
+}
+
+$('save').onclick = save;
+$('reload').onclick = () => { if (!dirty() || confirm('Discard unsaved changes?')) open($('file').value); };
+const onKey = e => {
+  if ((e.ctrlKey || e.metaKey) && e.key === 's') { e.preventDefault(); save(); }
+};
+document.addEventListener('keydown', onKey);
+// Ctrl+S also works while the preview has focus.
+$('preview').addEventListener('load', () => {
+  try { $('preview').contentDocument.addEventListener('keydown', onKey); } catch (e) {}
+});
+$('text').addEventListener('input', () => status(dirty() ? 'Unsaved changes' : ''));
+$('file').addEventListener('change', e => {
+  if (dirty() && !confirm('Discard unsaved changes?')) {
+    e.target.value = localStorage.getItem('editor-file');
+    return;
+  }
+  open(e.target.value);
+});
+window.addEventListener('beforeunload', e => { if (dirty()) e.preventDefault(); });
+
+(async () => {
+  await getState();
+  for (const f of state.files) $('file').add(new Option(f, f));
+  const last = localStorage.getItem('editor-file');
+  $('file').value = state.files.includes(last) ? last : state.files[0];
+  open($('file').value);
+})();
+</script>
+</body>
+</html>
