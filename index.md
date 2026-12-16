@@ -31,6 +31,8 @@ Alongside my PhD, I spent five years doing engineering design, simulation, and r
 ## News
 - **December 2026**: Our paper, "Rotational equivariance and locality in data-driven subgrid-scale closures", has been published in [Computer Methods in Applied Mechanics and Engineering](https://doi.org/10.1016/j.cma.2026.119690).
 
+- **December 2026**: Julian Schmid posted a preprint of our work on accelerated thermomechanics of polycrystals with symmetry-aware machine learning. This work is part of our machine learning for constitutive modelling efforts in the [Center for the Exascale Simulation of Coupled High-Enthalpy Fluid-Solid Interactions (CHEFSI)](https://chefsi.mit.edu/). Check it out on [arXiv](https://arxiv.org/abs/2612.23354).
+
 - **December 2026**: Abigail Bodner presented our poster on learning nested latent representations to recover fine-scale ocean dynamics at the AGU Fall Meeting in San Francisco ([poster](/docs/2026.12_AGU_Poster.pdf)).
 
 - **November 2026**: I presented something we're cooking up to correct hydrostatic models of ocean turbulence at an Interact session at the APS DFD 2026 meeting ([abstract](https://dfd-meeting.aps.org/dfd/2026/events/B05), [slide](/docs/2026.11.22_McConkey_Ryley_APS_DFD_Interact.pdf)).

@@ -89,11 +89,13 @@ See also [Google Scholar](https://scholar.google.com/citations?user=GcAsX_EAAAAJ
 
 ## Preprints and manuscripts under review
 
-1. **R. McConkey**, T. Buchanan, T. Smidt, A. Bodner, R. Dwight, P. Cinnella, "The Closure Challenge: a benchmark task for machine learning in turbulence modelling," *arXiv*:2603.28884 (2026). [arXiv](https://arxiv.org/abs/2603.28884)
+1. J. Schmid, A. Rau, T. Koker, S. Wyant, R. Radovitzky, T. Smidt, **R. McConkey**, "Accelerated thermomechanics of polycrystals with symmetry-aware machine learning," *arXiv*:2612.23354 (2026). [arXiv](https://arxiv.org/abs/2612.23354)
 
-2. **R. McConkey**, J. Balla, J. Bailey, A. Backour, E. Hofgard, T. Jaakkola, A. Bodner, T. Smidt, "Turbulence teaches equivariance to neural networks," *arXiv*:2602.04695 (2026). [arXiv](https://arxiv.org/abs/2602.04695)
+2. **R. McConkey**, T. Buchanan, T. Smidt, A. Bodner, R. Dwight, P. Cinnella, "The Closure Challenge: a benchmark task for machine learning in turbulence modelling," *arXiv*:2603.28884 (2026). [arXiv](https://arxiv.org/abs/2603.28884)
 
-3. N. Kalia, **R. McConkey**, E. Yee, F. S. Lien, "Bayesian optimization of the GEKO turbulence model for predicting flow separation over a smooth surface," *arXiv*:2502.11218 (2025). [arXiv](https://arxiv.org/abs/2502.11218)
+3. **R. McConkey**, J. Balla, J. Bailey, A. Backour, E. Hofgard, T. Jaakkola, A. Bodner, T. Smidt, "Turbulence teaches equivariance to neural networks," *arXiv*:2602.04695 (2026). [arXiv](https://arxiv.org/abs/2602.04695)
+
+4. N. Kalia, **R. McConkey**, E. Yee, F. S. Lien, "Bayesian optimization of the GEKO turbulence model for predicting flow separation over a smooth surface," *arXiv*:2502.11218 (2025). [arXiv](https://arxiv.org/abs/2502.11218)
 
 ## Peer-reviewed journal articles
 
