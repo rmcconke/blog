@@ -10,7 +10,7 @@ ROOT = File.expand_path("..", __dir__)
 # Build output lives outside the synced folder, so it is not copied around on every save.
 DEST = File.expand_path("~/.cache/blog-editor/_site")
 PORT = Integer(ENV.fetch("EDIT_PORT", "4010"))
-PAGES = %w(index.md research.md mentoring.md teaching.md writing.md merch.md).freeze
+PAGES = %w(index.md research.md mentoring.md teaching.md writing.md merch.md about.md).freeze
 
 def editable_files
   PAGES.select { |f| File.file?(File.join(ROOT, f)) } +

@@ -1,15 +1,35 @@
 ---
 layout: page
 title: Research
+collapsible: true
 ---
 
-# Research
+## Selected work
 
-I build machine learning methods for fluid mechanics and turbulence. Most of what I do sits at the point where a machine learning model interacts with a numerical solver.
+- **Inductive biases in machine learning for turbulence**. I started during my PhD, with an equivariant & realizability-informed architecture for predicting the Reynolds stress ([JFM Paper](https://www.cambridge.org/core/journals/journal-of-fluid-mechanics/article/realisabilityinformed-machine-learning-for-turbulence-anisotropy-mappings/0FADE317B80F7962EA990D1D9EA3C24A)). In my Postdoc, I continue this line of work, investigating equivariance in subgrid-scale modelling ([CMAME Paper](https://doi.org/10.1016/j.cma.2026.119690)).
+
+- **Machine learning for constitutive modelling in CHEFSI**, a DOE/NNSA PSAAP-IV Predictive Simulation Center at MIT. I lead the machine learning team (4-5 graduate students) on learning material response for thermal protection systems under atmospheric re-entry conditions. [Preprint](https://arxiv.org/abs/2612.23354) / [CHEFSI website](https://chefsi.mit.edu/)
+
+- **The Closure Challenge**, a continuously running, field-wide benchmark for machine learning in RANS turbulence modelling, under [ERCOFTAC SIG 54](https://www.ercoftac.org/special_interest_groups/54-machine-learning-for-fluid-dynamics/new-sig54-news-and-events-/). [Preprint](https://arxiv.org/abs/2603.28884) / [Main challenge page](https://github.com/rmcconke/closure-challenge-benchmark)
 
 ---
+
+
 
 ## Machine learning for turbulence modelling
+
+I no longer work in RANS turbulence modelling. But, I spent so much time doing it during my PhD. Although scientifically I have fallen out of love, I am still *personally* fond of RANS. Besides, Brian Launder (author of the [$k$-$\varepsilon$ model](https://doi.org/10.1016/0045-7825(74)90029-2)) is my academic great-grandfather. I continue the family business by running a field-wide benchmark, the Closure Challenge.
+
+### Benchmarking and evaluation
+
+[Preprint](https://arxiv.org/abs/2603.28884) / [Closure Challenge page](https://github.com/rmcconke/closure-challenge-benchmark)
+
+Machine learning for turbulence modelling has produced about a decade of papers, but without a public benchmark! Because every study selects its own evaluation flows, incremental progress is impossible to measure. Standardized/public benchmarks have been so important in many domains of machine learning, like computer vision. **The Closure Challenge** is this missing benchmark for the field. Test cases include periodic hills, a square duct, and the NASA wall-mounted hump, chosen to probe generalization across Reynolds number and geometry. It is a deliberately difficult benchmark.
+
+Tyler Buchanan and I developed it as equal contributors. We provide a huge amount of sample training data in OpenFOAM format. Happy Reynolds-averaging!
+
+### Reynolds stress prediction
+[JFM, 2025](https://doi.org/10.1017/jfm.2025.10618) / [IJCFD, 2022](https://arxiv.org/abs/2206.05226) / [PoF, 2022](https://doi.org/10.1063/5.0083074)
 
 RANS is the workhorse of industrial CFD, and its primary weakness is the closure model. In my PhD, I developed a framework for injecting anisotropy predictions into RANS simulations in a way that is stable and well-conditioned.
 
@@ -21,7 +41,7 @@ I made three primary contributions to data-driven turbulence modelling during my
 
 1. An orthogonal decomposition of the anisotropy tensor used as an inductive bias in the network architecture, together with a non-negativity constraint on the optimal eddy viscosity that promotes numerical stability ([Physics of Fluids, 2022](https://doi.org/10.1063/5.0083074)).
 
-2. A systematic study of generalization. While they transfer well to new parametric variations of a flow they have already seen, they transfer poorly to genuinely new flow types ([IJCFD, 2022](https://arxiv.org/abs/2206.05226)). This is a pessimistic result :( However, I think it is an important one, because it suggests these methods are better used to build specialized models for a given flow class than to chase a universal closure. It's related to the no free lunch theorem. It's effectively a new way to sensitize general RANS models to specific flows using domain-specific data.
+2. A systematic study of generalization. While they transfer well to new parametric variations of a flow they have already seen, these models transfer poorly to new flow types ([IJCFD, 2022](https://arxiv.org/abs/2206.05226)). This is a pessimistic result :( However, I think it is an important one, because it suggests these methods are better used to build specialized models for a given flow class than to chase a universal closure. I see it as related to the no free lunch theorem. It's effectively a new way to sensitize generic RANS models to specific flows using domain-specific data.
 
 3. A physics-based loss function that penalizes non-realizable predictions during training instead of correcting them afterwards, inside a formulation that keeps eddy-viscosity conditioning while embedding equivariance ([Journal of Fluid Mechanics, 2025](https://www.cambridge.org/core/journals/journal-of-fluid-mechanics/article/realisabilityinformed-machine-learning-for-turbulence-anisotropy-mappings/0FADE317B80F7962EA990D1D9EA3C24A)).
 
@@ -31,19 +51,18 @@ I made three primary contributions to data-driven turbulence modelling during my
 
 I tried these techniques on an industrial dataset, and they worked! I trained a corrective closure on LES data for architectural/wind engineering flows at [RWDI](https://rwdi.com/). We were able to achieve accuracy comparable to LES at only 1.5 to 2 times the cost of the baseline RANS simulation. For steady-state RANS flows, I believe the anisotropy tensor decomposition and injection technique I developed during my PhD is industrially viable.
 
-Another line of work I pursued during my PhD was calibration of existing turbulence models using data. I developed **turbo-RANS** (yes, we love the name), a black-box Bayesian optimization procedure for turbulence model coefficients. I love the vibes of Bayesian optimization. It's possible to use turbo-RANS with integral (e.g. lift coefficient), sparse (e.g., probe measurements), or dense (e.g., field measurements) reference data ([IJNMHFF, 2024](https://www.emerald.com/hff/article-abstract/34/8/2986/1234503/Turbo-RANS-straightforward-and-efficient-Bayesian?redirectedFrom=fulltext)). Nikhila Kalia and I applied turbo-RANS to the generalized $k$-$\omega$ ([GEKO](https://arc.aiaa.org/doi/10.2514/1.J065393)) model in our [preprint](https://arxiv.org/abs/2502.11218). I was surprised at how good the results from two equation models can be when you calibrate a few of their global coefficients! The plot below shows the GEKO model, but we see similar agreement with the good old fashioned $k$-$\omega$ model too.
+### Calibration (turbo-RANS)
+[IJNMHFF, 2024](https://www.emerald.com/hff/article-abstract/34/8/2986/1234503/Turbo-RANS-straightforward-and-efficient-Bayesian?redirectedFrom=fulltext)
+
+Another line of work I pursued during my PhD was calibration of existing turbulence models using data. I developed **turbo-RANS** (yes, we love the name), a black-box Bayesian optimization procedure for turbulence model coefficients. I love the vibes of Bayesian optimization, don't you? The sausage plots look nice.
+
+It's possible to use our procedure to calibrate turbulence models using integral (e.g. lift coefficient), sparse (e.g., probe measurements), or dense (e.g., field measurements) reference data . Nikhila Kalia and I applied turbo-RANS to the generalized $k$-$\omega$ ([GEKO](https://arc.aiaa.org/doi/10.2514/1.J065393)) model in our [preprint](https://arxiv.org/abs/2502.11218). I was surprised at how good the results from two equation models can be when you calibrate a few of their global coefficients! The plot below shows the GEKO model, but we see similar agreement with the good old fashioned $k$-$\omega$ model too.
 
 <img src="/images/geko_turbo_rans.png" alt="Comparison of mean streamwise velocity vertical profiles in a converging-diverging channel" style="width: 100%; max-width: 560px; height: auto;">
 
 *Comparison of mean streamwise velocity vertical profiles at different x-locations in a converging-diverging channel at Re = 12,600. From our [preprint](https://arxiv.org/abs/2502.11218).*
 
-## Benchmarking and evaluation
 
-Machine learning for turbulence modelling has produced about a decade of papers, but without a public benchmark! Because every study selects its own evaluation flows, incremental progress is impossible to measure. Standardized/public benchmarks have been so important in many domains of machine learning, like computer vision.
-
-**The Closure Challenge** came out of a conversation I had with Paola Cinnella and Richard Dwight at a conference, where I raised the missing benchmark as the thing holding the field back. Paola brought it under [ERCOFTAC Special Interest Group 54](https://www.ercoftac.org/special_interest_groups/54-machine-learning-for-fluid-dynamics/new-sig54-news-and-events-/), where it now runs continuously as a field-wide benchmark. Test cases include periodic hills, a square duct, and the NASA wall-mounted hump, chosen to probe generalization across Reynolds number and geometry. It is a deliberately difficult benchmark.
-
-Tyler Buchanan and I developed it as equal contributors. I built the evaluation and scoring package, the metrics, and the submission process, and Tyler contributed much of the data and organization. Together we provide a huge amount of sample training data in OpenFOAM format on the [Closure Challenge github page](https://github.com/rmcconke/closure-challenge-benchmark). I serve as benchmark steward, which means I evaluate every submission and maintain the leaderboard. Six international research groups are on the leaderboard so far. Details are in our [preprint](https://arxiv.org/abs/2603.28884).
 
 ## Subgrid-scale modelling for LES
 

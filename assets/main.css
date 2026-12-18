@@ -132,3 +132,14 @@ a:hover {
 .remark-content {
     text-align: right;
 }
+/* Dropdown sections (pages with `collapsible: true`) */
+details.section-fold {
+    margin: 0.5em 0;
+}
+details.section-fold > summary {
+    cursor: pointer;
+}
+details.section-fold > summary > h2 {
+    display: inline;
+    font-size: 1.17em;
+}

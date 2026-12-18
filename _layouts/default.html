@@ -12,5 +12,48 @@
     if (a.hostname !== location.hostname) a.target = '_blank';
   });
 </script>
+{%- if page.collapsible %}
+<script>
+  // Fold each h2 section that comes after the page's first <hr> into a
+  // <details> dropdown (closed by default). Content above the <hr> stays as is.
+  (function () {
+    var content = document.querySelector('.content');
+    var hr = content.querySelector(':scope > hr');
+    if (!hr) return;
+    var node = hr.nextElementSibling;
+    while (node) {
+      if (node.tagName !== 'H2') { node = node.nextElementSibling; continue; }
+      var details = document.createElement('details');
+      details.className = 'section-fold';
+      var summary = document.createElement('summary');
+      content.insertBefore(details, node);
+      summary.appendChild(node);
+      details.appendChild(summary);
+      var next = details.nextElementSibling;
+      while (next && next.tagName !== 'H2' && next.tagName !== 'HR') {
+        var after = next.nextElementSibling;
+        details.appendChild(next);
+        next = after;
+      }
+      node = next;
+    }
+    // Links to a heading inside a closed section (e.g. #benchmarking-and-evaluation)
+    // open that section and scroll to the heading.
+    function openTarget() {
+      var id = decodeURIComponent(location.hash.slice(1));
+      var target = id && document.getElementById(id);
+      var fold = target && target.closest('details.section-fold');
+      if (fold) { fold.open = true; target.scrollIntoView(); }
+    }
+    window.addEventListener('hashchange', openTarget);
+    // Re-clicking a link to the current hash fires no hashchange.
+    document.addEventListener('click', function (e) {
+      var a = e.target.closest('a[href*="#"]');
+      if (a && a.pathname === location.pathname) setTimeout(openTarget);
+    });
+    openTarget();
+  })();
+</script>
+{%- endif %}
 </body>
 </html>
