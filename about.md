@@ -8,8 +8,6 @@ I graduated from the University of Alberta in 2019 with a Bachelor of Science in
 
 My diverse experience includes mechanical design, software implementation, and industrial research and development. At [MACH32](https://www.mach32.net/), a medical device startup company, I was the sole simulation engineer and an inventor on three devices. I designed and simulated novel autoinjectors, along with a portable negative-pressure isolation tent that went from an emergency physician describing the problem to a device on the market in about 40 days during the first year of the COVID-19 pandemic. I designed and ran the experimental validation campaign behind its published performance specification, and it was adopted by University Health Network in Toronto. I also worked on automating CFD simulations as a Software Developer at [Orbital Stack](https://orbitalstack.com/), a wind engineering startup company. In the Research and Development group (Labs) at [RWDI](https://rwdi.com/en_ca/), I developed and implemented machine learning based tools to augment simulations and wind tunnel experiments.
 
-Alongside my PhD, I spent five years doing engineering design, simulation, and research in industry. I designed medical devices like autoinjectors and aerosol containment devices at [MACH32](https://www.mach32.net/), automated CFD workflows at [Orbital Stack](https://orbitalstack.com/), and developed machine learning models for wind engineering at [RWDI](https://rwdi.com/en_ca/).
-
 Outside work, I do landscape photography, play trombone in the MIT Concert Band, tutor at a Cambridge high school every week, and build hobby electronics.
 
 
