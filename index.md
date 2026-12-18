@@ -6,7 +6,7 @@ layout: page
     style="float: right; max-width: 33%; margin: 0 0 1em 2em; border-radius: 50%">
 
 
-# Ryley McConkey, PhD
+# Ryley McConkey <span style="font-size: 1rem; font-weight: normal;">PhD</span>
 
 [Google Scholar](https://scholar.google.com/citations?user=GcAsX_EAAAAJ&hl=en) / [Github](https://github.com/rmcconke) / [Email](mailto:rmcconke@mit.edu)
 

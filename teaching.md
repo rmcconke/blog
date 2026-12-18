@@ -13,7 +13,7 @@ I wrote a [blog post](https://ryleymcconkey.com/2025/12/fluid-mechanics-teaching
 - [Seminar on dimensional analysis](/docs/Tutorial_6_Dimensional_Analysis_and_Similarity.pdf), and the [TA instructions](/docs/Tutorial_6_TA_Instructions.pdf) for this seminar.
 - [My course project](/docs/ME_351_Winter_2024_Project.pdf), [project resources](/docs/ME351_project.zip), and [video explaining the project](https://www.youtube.com/embed/_8mzf9kiDdA?si=laihfrTZpbN3VQDQ).
   
-Here is a YouTube playlist of my lectures:
+Here is a [YouTube playlist](https://youtube.com/playlist?list=PLuV-XJJZrRRdR_fZkK2JFPJcnh6oagg20&si=jdZgT-ge196B0tzu) of my lectures:
 <iframe width="560" height="315" src="https://www.youtube.com/embed/videoseries?si=N4ilikCJetOcjntN&amp;list=PLuV-XJJZrRRdR_fZkK2JFPJcnh6oagg20" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 ## Building my teaching skills
