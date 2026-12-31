@@ -143,3 +143,10 @@ details.section-fold > summary > h2 {
     display: inline;
     font-size: 1.17em;
 }
+
+/* Homepage headshot: a third of the column on desktop, bigger on phones */
+.headshot { float: right; max-width: 33%; margin: 0 0 1em 2em; border-radius: 50%; }
+@media (max-width: 600px) {
+  /* Centred above the name, so the name doesn't wrap around it */
+  .headshot { float: none; display: block; max-width: 65%; margin: 0 auto 1em; }
+}

@@ -2,8 +2,7 @@
 layout: page
 ---
 
-<img alt="Ryley McConkey" src="/images/prof_pic.jpg"
-    style="float: right; max-width: 33%; margin: 0 0 1em 2em; border-radius: 50%">
+<img alt="Ryley McConkey" src="/images/prof_pic.jpg" class="headshot">
 
 
 # Ryley McConkey <span style="font-size: 1rem; font-weight: normal;">PhD</span>
