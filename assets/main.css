@@ -150,3 +150,6 @@ details.section-fold > summary > h2 {
   /* Centred above the name, so the name doesn't wrap around it */
   .headshot { float: none; display: block; max-width: 65%; margin: 0 auto 1em; }
 }
+
+/* YouTube embeds: 560 px wide on desktop, full column width on phones, always 16:9 */
+iframe[src*="youtube.com/embed"] { width: 100%; max-width: 560px; height: auto; aspect-ratio: 16 / 9; }
